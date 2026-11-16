@@ -1,60 +1,60 @@
-import Reveal from "./Reveal";
+import Reveal from './Reveal';
 
 function Projects() {
   const projects = [
     {
-      title: "The Wild Osis - for Users",
+      title: 'The Wild Osis - for Users',
       description:
-        "A hotel booking website for users to explore and book cabins, with authentication. Built with Next.js and Supabase. The platform also includes a personal profile page where users can view and edit their information, and a section to manage and track their reservations.",
-      image: "/images/The-Wild-Oasis-User.jpeg",
-      tech: ["Next.js", "Tailwind CSS", "Supabase", "Vercel"],
-      link: "https://the-wild-oasis-user-jet.vercel.app/",
+        'A hotel booking website for users to explore and book cabins, with authentication. Built with Next.js and Supabase. The platform also includes a personal profile page where users can view and edit their information, and a section to manage and track their reservations.',
+      image: '/images/The-Wild-Oasis-User.jpeg',
+      tech: ['Next.js', 'Tailwind CSS', 'Supabase', 'Vercel'],
+      link: 'https://the-wild-oasis-user-jet.vercel.app/',
     },
     {
-      title: "ShopiWafy E-commerce",
+      title: 'ShopiWafy E-commerce',
       description:
-        "A responsive e-commerce platform where users can browse and place orders, with admin dashboard to manage orders, update their status, and view all users. Built with React.js and Supabase, and real-time data updates.",
-      image: "/images/shopiwafy.jpeg",
-      tech: ["React.js", "Tailwind CSS", "Supabase", "Netlify"],
-      link: "https://shopiwafy.netlify.app/",
+        'A responsive e-commerce platform where users can browse and place orders, with admin dashboard to manage orders, update their status, and view all users. Built with React.js and Supabase, and real-time data updates.',
+      image: '/images/shopiwafy.jpeg',
+      tech: ['React.js', 'Tailwind CSS', 'Supabase', 'Vercel'],
+      link: 'https://shopiwafy.vercel.app/',
     },
     {
-      title: "The Wild Osis - Hotel Dashboard",
+      title: 'The Wild Osis - Hotel Dashboard',
       description:
-        "A hotel dashboard for managing bookings, cabins, and statistics (React, Supabase). Built for desktop use only, with Dark Mode, authentication, sorting, and reusable component patterns.",
+        'A hotel dashboard for managing bookings, cabins, and statistics (React, Supabase). Built for desktop use only, with Dark Mode, authentication, sorting, and reusable component patterns.',
 
-      image: "/images/the-wild-oasis.jpeg",
-      tech: ["React.js", "Styled Components", "Supabase", "Netlify"],
-      link: "https://a-hotel-wild-oasis.netlify.app/",
+      image: '/images/the-wild-oasis.jpeg',
+      tech: ['React.js', 'Styled Components', 'Supabase', 'Vercel'],
+      link: 'https://a-wild-oasis.vercel.app/',
     },
     {
-      title: "Perhaps You Will Be Guided",
+      title: 'Perhaps You Will Be Guided',
       description:
-        "A religious website that shares Prophet stories, live Quran radio, and diverse Islamic Q&A.",
-      image: "/images/perhaps-you-will-be-guided.jpeg",
-      tech: ["React.js", "CSS Modules", "Vercel"],
-      link: "https://perhaps-you-will-be-guided.vercel.app/",
+        'A religious website that shares Prophet stories, live Quran radio, and diverse Islamic Q&A.',
+      image: '/images/perhaps-you-will-be-guided.jpeg',
+      tech: ['React.js', 'CSS Modules', 'Vercel'],
+      link: 'https://perhaps-you-will-be-guided.vercel.app/',
     },
     {
-      title: "To-Do List App",
+      title: 'To-Do List App',
       description: "It's like to do list for task manager.",
-      image: "/images/to-do-list.jpeg",
-      tech: ["React.js", "CSS Modules", "Vercel"],
-      link: "https://kanban-task-management-beige.vercel.app/",
+      image: '/images/to-do-list.jpeg',
+      tech: ['React.js', 'CSS Modules', 'Vercel'],
+      link: 'https://kanban-task-management-beige.vercel.app/',
     },
     {
-      title: "HooBank App",
-      description: "Simple banking landing page (HTML, CSS, JS).",
-      image: "/images/hoobank.jpeg",
-      tech: ["HTML", "CSS", "JavaScript", "GitHub Pages"],
-      link: "https://mostafaelmowafy.github.io/HooBank/",
+      title: 'HooBank App',
+      description: 'Simple banking landing page (HTML, CSS, JS).',
+      image: '/images/hoobank.jpeg',
+      tech: ['HTML', 'CSS', 'JavaScript', 'GitHub Pages'],
+      link: 'https://mostafaelmowafy.github.io/HooBank/',
     },
     {
-      title: "Old - Portfolio Website",
-      description: " Old personal site with contact and projects Info & Links.",
-      image: "/images/portfolio.jpeg",
-      tech: ["HTML", "CSS", "JavaScript", "GitHub Pages"],
-      link: "https://mostafaelmowafy.github.io/Portfolio/",
+      title: 'Old - Portfolio Website',
+      description: ' Old personal site with contact and projects Info & Links.',
+      image: '/images/portfolio.jpeg',
+      tech: ['HTML', 'CSS', 'JavaScript', 'Vercel'],
+      link: 'https://my-old-portfolio-six.vercel.app/',
     },
   ];
 
@@ -86,7 +86,7 @@ function Projects() {
               className=" bg-white dark:bg-darksecoundarybg rounded-lg hover:scale-105 duration-200 overflow-hidden"
             >
               <a
-                href={project.link || "#"}
+                href={project.link || '#'}
                 target="_blank"
                 rel="noopener noreferrer"
               >
