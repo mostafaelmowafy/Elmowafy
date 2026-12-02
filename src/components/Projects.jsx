@@ -3,6 +3,23 @@ import Reveal from './Reveal';
 function Projects() {
   const projects = [
     {
+      title: 'HMR On Spot | Freelance, Front-End (Angular, AI-assisted)',
+      description: `
+      Web platform for Australia's Home Medicines Review service, connecting GPs, patients and accredited pharmacists. Built the front end: an interactive Medicare eligibility screener, consultation booking, a GP and clinic referral flow, and a responsive interface with light and dark themes. `,
+      image: '/images/HMR.png',
+      tech: ['Angular', 'TypeScript', 'SCSS', 'Claude AI'],
+      link: 'https://fr.hmros.com.au/',
+    },
+    {
+      title: 'The Wild Osis - Dashboard',
+      description: `
+      The dashboard allows managing bookings, cabins, and is designed for desktop use only.
+      Built using React, Supabase and Tailwind, with Dark Mode, authentication, and reusable components. `,
+      image: '/images/The-Wild-Oasis-User.jpeg',
+      tech: ['React.js', 'Tailwind CSS', 'Supabase', 'Vercel'],
+      link: 'https://a-wild-oasis.vercel.app/',
+    },
+    {
       title: 'The Wild Osis - for Users',
       description:
         'A hotel booking website for users to explore and book cabins, with authentication. Built with Next.js and Supabase. The platform also includes a personal profile page where users can view and edit their information, and a section to manage and track their reservations.',

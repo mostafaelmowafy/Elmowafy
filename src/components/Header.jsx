@@ -1,9 +1,9 @@
-import { useEffect, useRef, useState } from "react";
-import { GrProjects, GrServices } from "react-icons/gr";
-import { IoHomeOutline } from "react-icons/io5";
-import { MdInfoOutline, MdOutlineWorkspacePremium } from "react-icons/md";
-import { RiContactsLine } from "react-icons/ri";
-import DarkModeToggle from "./DarkModeToggle";
+import { useEffect, useRef, useState } from 'react';
+import { GrProjects, GrServices } from 'react-icons/gr';
+import { IoHomeOutline } from 'react-icons/io5';
+import { MdInfoOutline, MdOutlineWorkspacePremium } from 'react-icons/md';
+import { RiContactsLine } from 'react-icons/ri';
+import DarkModeToggle from './DarkModeToggle';
 
 function Header() {
   const [open, setOpen] = useState(false);
@@ -15,9 +15,9 @@ function Header() {
         setOpen(false);
       }
     }
-    document.addEventListener("mousedown", handleClickOutside);
+    document.addEventListener('mousedown', handleClickOutside);
     return () => {
-      document.removeEventListener("mousedown", handleClickOutside);
+      document.removeEventListener('mousedown', handleClickOutside);
     };
   }, []);
 
@@ -28,7 +28,7 @@ function Header() {
 
   return (
     <header className="fixed top-0 left-0 w-full backdrop-blur-md text-secondaryheader dark:text-darksecondaryheader p-6 flex justify-between items-center shadow z-50">
-      <div className="font-oleo font-black">Mowafy</div>
+      <div className="font-oleo font-black">Elmowafy</div>
 
       {/* Desktop Menu */}
       <nav className="md:block hidden">
@@ -67,7 +67,7 @@ function Header() {
       </nav>
       <div className="mt-3 mb-1 justify-center md:flex hidden">
         <a
-          href="https://drive.google.com/uc?export=download&id=1FE0xY_HpwlaqvktghsyHPh_337LAOown"
+          href="https://drive.google.com/uc?export=download&id=1UCa-i_aIN6SuN7NLhxj-M4SAraO2Ld4Q"
           className="text-sm px-3 py-1 mb-2 border border-secondaryheader dark:border-gray-600 rounded hover:bg-icon dark:hover:bg-gray-700 duration-300"
           download
         >
@@ -88,17 +88,17 @@ function Header() {
         >
           <span
             className={`h-1 bg-black dark:bg-darksecondaryheader rounded transition-all duration-300 ${
-              open ? "w-5" : "w-3 group-hover:w-5"
+              open ? 'w-5' : 'w-3 group-hover:w-5'
             }`}
           ></span>
           <span
             className={`h-1 bg-black dark:bg-darksecondaryheader rounded transition-all duration-300 ${
-              open ? "w-5" : "w-5"
+              open ? 'w-5' : 'w-5'
             }`}
           ></span>
           <span
             className={`h-1 bg-black dark:bg-darksecondaryheader rounded transition-all duration-300 self-end ${
-              open ? "w-5" : "w-3 group-hover:w-5"
+              open ? 'w-5' : 'w-3 group-hover:w-5'
             }`}
           ></span>
         </div>

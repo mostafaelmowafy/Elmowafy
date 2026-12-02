@@ -18,17 +18,17 @@ function About() {
 
       <h1 className=" text-2xl font-extrabold">About Me</h1>
       <h3 className=" font-semibold text-xs bg-gradient-to-r from-primary to-pragraph bg-clip-text text-transparent">
-        Get to new me
+        Get to know me
       </h3>
       <div className=" text-pragraph dark:text-darksecondaryheader max-w-2xl p-6 mx-auto mt-4">
         <p className=" mb-4">
           Hi there! I'm Mostafa Elmowafy, a Front-End Developer specializing in
           Next.js & React.js. I enjoy building responsive and scalable web
-          applications with modern technologies like{" "}
-          <b> Next.js React.js, Tailwind CSS, and Supabase</b>.
+          applications with modern technologies like{' '}
+          <b> Next.js, React.js, Tailwind CSS, and Supabase</b>.
         </p>
         <p className=" mb-4">
-          During my journey, I’ve worked on projects ranging from{" "}
+          During my journey, I’ve worked on projects ranging from{' '}
           <b> e-commerce platforms to interactive dashboards</b>, always
           focusing on clean code and user-friendly design.
         </p>
